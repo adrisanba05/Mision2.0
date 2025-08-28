@@ -1,0 +1,25 @@
+/* Reset básico para eliminar márgenes y padding por defecto */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.menu {
+  background-color: #041645;
+  min-height: 100vh; /* Altura mínima del 100% de la ventana */
+  width: 100%;
+  color: white; /* Para que el texto se vea en el fondo oscuro */
+}
+
+/* Si tu contenido necesita padding para no quedar pegado a los bordes */
+.content-wrapper {
+  padding: 20px;
+}
